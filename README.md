@@ -3,7 +3,7 @@
 
 ### 🐛🤖 Still Debugging. Now with AI Agents.
 
-I've been tinkering with LLMs and AI agents in my spare time. One thing led to another, and I ended up building a few little side projects. 
+I've been tinkering with LLMs and AI agents in my spare time. One thing led to another, and I ended up building a few little side projects (including deterministic AI systems, enterprise interoperability tools (.NET / Python), and agentic workflows). 
 
 If any of these projects — or even just an idea from one of them — proves useful to someone, I'll be happy.
 

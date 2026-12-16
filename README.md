@@ -28,6 +28,21 @@ Explore my public AI projects below. Each project includes a short video walkthr
 
 ---
 
+## ✍️ Technical Articles
+
+### Governed AI Engineering: Beyond Vibe Coding
+
+Engineering reliable software with AI coding agents,
+deterministic guardrails, and evidence-based acceptance.
+
+| Article | Topic | Platform |
+|---|---|---|
+| [Building AI with AI: Why My Desktop Agent Has No Direct Execution Authority](https://dev.to/serge_ger/building-ai-with-ai-why-my-desktop-agent-has-no-direct-execution-authority-47nm) | AI Governance, Desktop Architecture, Deterministic Execution | DEV Community |
+
+[Follow my technical blog on DEV Community](https://dev.to/serge_ger)
+
+---
+
 ### 🤝 Let's Connect
 
 Interested in AI agents, open source, or just swapping ideas? Feel free to reach out.

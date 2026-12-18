@@ -30,13 +30,15 @@ Explore my public AI projects below. Each project includes a short video walkthr
 
 ## ✍️ Technical Articles
 
-### Governed AI Engineering: Beyond Vibe Coding
+### Engineering Reliable Systems in the Age of AI
 
-Engineering reliable software with AI coding agents,
-deterministic guardrails, and evidence-based acceptance.
+My articles explore distributed systems, financial technology,
+AI governance, software architecture, and the engineering
+decisions behind my open-source projects.
 
 | Article | Topic | Platform |
 |---|---|---|
+| [What Exactly-Once Execution Really Means in a Trading System](https://dev.to/serge_ger/what-exactly-once-execution-really-means-in-a-trading-system-6f6) | Distributed Systems, FinTech, Kafka, Fault Tolerance | DEV Community |
 | [Building AI with AI: Why My Desktop Agent Has No Direct Execution Authority](https://dev.to/serge_ger/building-ai-with-ai-why-my-desktop-agent-has-no-direct-execution-authority-47nm) | AI Governance, Desktop Architecture, Deterministic Execution | DEV Community |
 
 [Follow my technical blog on DEV Community](https://dev.to/serge_ger)

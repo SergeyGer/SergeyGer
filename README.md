@@ -31,18 +31,18 @@ Explore my public AI projects below. Each project includes a short video walkthr
 
 ## ✍️ Technical Articles
 
-### Engineering Reliable Systems in the Age of AI
+### Software Engineering, AI & Quantitative Finance
 
-My articles explore distributed systems, financial technology,
-AI governance, software architecture, and the engineering
-decisions behind my open-source projects.
+I write about distributed systems, AI governance, quantitative finance,
+and the engineering and product decisions behind my open-source projects.
 
 | Article | Topic | Platform |
 |---|---|---|
+| [Why Did the Covered Call With More Wins Earn Less?](https://www.linkedin.com/pulse/why-did-covered-call-more-wins-earn-less-sergey-gerasimov-fxwhe/) | Quantitative Finance, Options Trading, Backtesting, Risk Management | LinkedIn |
 | [What Exactly-Once Execution Really Means in a Trading System](https://dev.to/serge_ger/what-exactly-once-execution-really-means-in-a-trading-system-6f6) | Distributed Systems, FinTech, Kafka, Fault Tolerance | DEV Community |
 | [Building AI with AI: Why My Desktop Agent Has No Direct Execution Authority](https://dev.to/serge_ger/building-ai-with-ai-why-my-desktop-agent-has-no-direct-execution-authority-47nm) | AI Governance, Desktop Architecture, Deterministic Execution | DEV Community |
 
-[Follow my technical blog on DEV Community](https://dev.to/serge_ger)
+📚 Follow my publications on [DEV Community](https://dev.to/serge_ger) · [LinkedIn](https://www.linkedin.com/in/sergeger/)
 
 ---
 
